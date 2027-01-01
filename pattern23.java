@@ -2,7 +2,7 @@ package Patterns;
 
 public class pattern23 {
     public static void main(String[]args) { 
-        int n=5;
+        int n=8;
             int size = 2 * n - 1;
             for (int i = 0; i < size; i++) {
                 for (int j = 0; j < size; j++) {
